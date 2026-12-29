@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rober Perfumes e Cosméticos | São Bernardo do Campo</title>
+  <meta name="description" content="Perfumes, cosméticos e produtos de higiene pessoal no Centro de São Bernardo do Campo. Empresa aberta em 1994.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;800&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="barra-topo">
+    <span><i class="fa-solid fa-phone"></i> (11) 4780-3650</span>
+    <span><i class="fa-solid fa-location-dot"></i> Rua Marechal Deodoro, 1405, Centro, São Bernardo do Campo/SP</span>
+  </div>
+
+  <header class="cabecalho">
+    <a href="#inicio" class="logo"><i class="fa-solid fa-spray-can-sparkles"></i> Rober</a>
+    <form class="busca" id="form-busca" role="search">
+      <input type="search" id="campo-busca" placeholder="Buscar perfume ou cosmético" aria-label="Buscar produtos">
+      <button type="submit" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></button>
+    </form>
+    <button class="btn-icone" id="abrir-carrinho" aria-label="Abrir carrinho">
+      <i class="fa-solid fa-bag-shopping"></i><span id="contador">0</span>
+    </button>
+    <button class="btn-icone" id="abrir-menu" aria-label="Abrir menu" aria-expanded="false">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </header>
+
+  <nav class="menu" id="menu">
+    <a href="#inicio">Início</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#como-comprar">Como comprar</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#duvidas">Dúvidas</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <main>
+    <section class="destaque" id="inicio">
+      <div>
+        <h1>Seu perfume e seus cuidados, no centro de São Bernardo</h1>
+        <p>Fragrâncias, maquiagem, cabelos, pele e higiene pessoal em um só lugar.</p>
+        <a href="#produtos" class="botao">Ver produtos</a>
+      </div>
+      <div class="destaque-icones" aria-hidden="true">
+        <i class="fa-solid fa-spray-can-sparkles"></i>
+        <i class="fa-solid fa-wand-magic-sparkles"></i>
+        <i class="fa-solid fa-pump-soap"></i>
+        <i class="fa-solid fa-heart"></i>
+      </div>
+    </section>
+
+    <section class="vantagens">
+      <article><i class="fa-solid fa-store"></i><h3>Loja física</h3><p>Visite-nos no Centro.</p></article>
+      <article><i class="fa-solid fa-calendar-check"></i><h3>Desde 1994</h3><p>Mais de 30 anos de empresa.</p></article>
+      <article><i class="fa-solid fa-headset"></i><h3>Atendimento</h3><p>Tire dúvidas por telefone.</p></article>
+      <article><i class="fa-solid fa-rotate-left"></i><h3>Arrependimento</h3><p>7 dias nas compras à distância.</p></article>
+    </section>
+
+    <section class="secao" id="produtos">
+      <h2>Nossos produtos</h2>
+      <p>Itens e preços ilustrativos, a substituir pelo catálogo real.</p>
+      <div class="filtros" role="group" aria-label="Filtrar por categoria">
+        <button class="filtro ativo" data-filtro="todos"><i class="fa-solid fa-border-all"></i> Todos</button>
+        <button class="filtro" data-filtro="perfumes"><i class="fa-solid fa-spray-can-sparkles"></i> Perfumes</button>
+        <button class="filtro" data-filtro="maquiagem"><i class="fa-solid fa-wand-magic-sparkles"></i> Maquiagem</button>
+        <button class="filtro" data-filtro="cabelos"><i class="fa-solid fa-scissors"></i> Cabelos</button>
+        <button class="filtro" data-filtro="pele"><i class="fa-solid fa-sun"></i> Pele e higiene</button>
+      </div>
+
+      <div class="grade" id="grade">
+        <article class="produto" data-categoria="perfumes" data-nome="Perfume floral 100 ml" data-preco="129.90">
+          <div class="foto rosa"><i class="fa-solid fa-spray-can-sparkles"></i></div>
+          <h3>Perfume floral 100 ml</h3>
+          <p>Notas de flores, para o dia a dia.</p>
+          <strong>R$ 129,90</strong>
+          <button class="adicionar"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+        </article>
+        <article class="produto" data-categoria="perfumes" data-nome="Colônia amadeirada 100 ml" data-preco="119.90">
+          <div class="foto roxo"><i class="fa-solid fa-spray-can"></i></div>
+          <h3>Colônia amadeirada 100 ml</h3>
+          <p>Aroma marcante, ideal para a noite.</p>
+          <strong>R$ 119,90</strong>
+          <button class="adicionar"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+        </article>
+        <article class="produto" data-categoria="maquiagem" data-nome="Batom cremoso" data-preco="29.90">
+          <div class="foto laranja"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h3>Batom cremoso</h3>
+          <p>Cor intensa e toque macio.</p>
+          <strong>R$ 29,90</strong>
+          <button class="adicionar"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+        </article>
+        <article class="produto" data-categoria="cabelos" data-nome="Kit shampoo e condicionador" data-preco="54.90">
+          <div class="foto turquesa"><i class="fa-solid fa-bottle-droplet"></i></div>
+          <h3>Kit shampoo e condicionador</h3>
+          <p>Limpeza e hidratação para os fios.</p>
+          <strong>R$ 54,90</strong>
+          <button class="adicionar"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+        </article>
+        <article class="produto" data-categoria="pele" data-nome="Protetor solar FPS 50" data-preco="59.90">
+          <div class="foto laranja"><i class="fa-solid fa-sun"></i></div>
+          <h3>Protetor solar FPS 50</h3>
+          <p>Proteção diária para o rosto.</p>
+          <strong>R$ 59,90</strong>
+          <button class="adicionar"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+        </article>
+        <article class="produto" data-categoria="pele" data-nome="Sabonete líquido 250 ml" data-preco="19.90">
+          <div class="foto turquesa"><i class="fa-solid fa-pump-soap"></i></div>
+          <h3>Sabonete líquido 250 ml</h3>
+          <p>Perfumado, para mãos e corpo.</p>
+          <strong>R$ 19,90</strong>
+          <button class="adicionar"><i class="fa-solid fa-cart-plus"></i> Adicionar</button>
+        </article>
+      </div>
+      <p id="sem-resultado" hidden>Nenhum produto encontrado. Tente outra palavra ou escolha "Todos".</p>
+    </section>
+
+    <section class="secao passos" id="como-comprar">
+      <h2>Como comprar</h2>
+      <ol>
+        <li><i class="fa-solid fa-hand-pointer"></i> Escolha os produtos e adicione ao carrinho.</li>
+        <li><i class="fa-solid fa-phone-volume"></i> Ligue para confirmar estoque, preço e entrega.</li>
+        <li><i class="fa-solid fa-box-open"></i> Retire na loja ou combine o envio.</li>
+      </ol>
+    </section>
+
+    <section class="secao" id="sobre">
+      <h2>Sobre a Rober</h2>
+      <p>A Distribuidora de Perfumes e Cosméticos Rober LTDA foi aberta em 24 de junho de 1994. Atua no comércio varejista de cosméticos, perfumaria e higiene pessoal, no Centro de São Bernardo do Campo.</p>
+    </section>
+
+    <section class="secao" id="duvidas">
+      <h2>Dúvidas frequentes</h2>
+      <details><summary>Posso retirar o pedido na loja?</summary><p>Sim. Ligue antes para confirmar a disponibilidade.</p></details>
+      <details><summary>Quais as formas de pagamento?</summary><p>[Informar as formas aceitas]</p></details>
+      <details><summary>Qual o prazo de entrega?</summary><p>[Informar região atendida, prazo e valor do frete]</p></details>
+      <details><summary>Posso desistir da compra?</summary><p>Nas compras fora da loja física, você tem 7 dias a partir do recebimento para desistir, conforme o artigo 49 do Código de Defesa do Consumidor.</p></details>
+    </section>
+
+    <section class="secao contato" id="contato">
+      <h2>Fale com a gente</h2>
+      <ul>
+        <li><i class="fa-solid fa-phone"></i> <a href="tel:+551147803650">(11) 4780-3650</a></li>
+        <li><i class="fa-solid fa-envelope"></i> <a href="mailto:dedcont@terra.com.br">dedcont@terra.com.br</a></li>
+        <li><i class="fa-solid fa-location-dot"></i> Rua Marechal Deodoro, 1405, Centro, São Bernardo do Campo/SP, CEP 09710-012</li>
+        <li><i class="fa-solid fa-clock"></i> [Informar horário de funcionamento]</li>
+      </ul>
+      <iframe title="Mapa da loja" loading="lazy" src="https://www.google.com/maps?q=Rua+Marechal+Deodoro,+1405,+S%C3%A3o+Bernardo+do+Campo&output=embed"></iframe>
+    </section>
+  </main>
+
+  <aside class="carrinho" id="carrinho" aria-label="Carrinho" hidden>
+    <header>
+      <h2>Seu carrinho</h2>
+      <button class="btn-icone" id="fechar-carrinho" aria-label="Fechar carrinho"><i class="fa-solid fa-xmark"></i></button>
+    </header>
+    <ul id="itens-carrinho"></ul>
+    <p>Total: <strong id="total">R$ 0,00</strong></p>
+    <a href="tel:+551147803650" class="botao"><i class="fa-solid fa-phone"></i> Ligar para fechar o pedido</a>
+  </aside>
+
+  <footer class="rodape">
+    <p><strong>Distribuidora de Perfumes e Cosméticos Rober LTDA</strong></p>
+    <p>CNPJ 00.023.222/0001-20 | Inscrição Estadual 635.273.277.117</p>
+    <p>Rua Marechal Deodoro, 1405, Centro, São Bernardo do Campo/SP, CEP 09710-012</p>
+    <p><a href="politica-de-privacidade.html"><i class="fa-solid fa-shield-halved"></i> Política de Privacidade</a></p>
+  </footer>
+
+  <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
